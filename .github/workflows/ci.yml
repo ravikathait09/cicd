@@ -13,3 +13,4 @@ jobs:
       
       - name: Run a test script
         run: echo "CI pipeline is working fine!"
+# testing protection
